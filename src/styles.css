@@ -77,3 +77,15 @@ body {
     letter-spacing: -0.05em;
     color: #ECEDF04D;
 }
+
+.main-field:has(.ng-invalid.ng-touched) {
+    border-color: red;
+}
+
+.input-error {
+    margin-top: 1px;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: red;
+}
